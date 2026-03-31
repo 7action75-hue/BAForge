@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BAForge — AI-Powered BA Toolkit</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Georgia', 'Times New Roman', serif; background: #0F172A; color: #F8FAFC; min-height: 100vh; }
+    .container { max-width: 880px; margin: 0 auto; padding: 60px 24px; }
+    .logo { display: flex; align-items: center; gap: 16px; margin-bottom: 12px; }
+    .logo-mark { width: 56px; height: 56px; border-radius: 16px; background: linear-gradient(135deg, #B45309, #D97706); display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 800; color: #fff; }
+    h1 { font-size: 36px; font-weight: 700; letter-spacing: -0.5px; }
+    .tagline { font-size: 14px; color: #94A3B8; margin-bottom: 48px; font-family: 'Calibri', 'Segoe UI', sans-serif; }
+    h2 { font-size: 20px; margin-bottom: 16px; color: #D97706; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 48px; }
+    .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin-bottom: 48px; }
+    .card { background: #1E293B; border: 1px solid rgba(255,255,255,0.06); border-radius: 16px; padding: 24px; text-decoration: none; color: #F8FAFC; transition: all 0.2s; display: block; }
+    .card:hover { border-color: #D97706; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(180,83,9,0.15); }
+    .card h3 { font-size: 17px; margin-bottom: 8px; }
+    .card p { font-size: 13px; color: #94A3B8; line-height: 1.6; font-family: 'Calibri', 'Segoe UI', sans-serif; }
+    .badge { display: inline-block; font-size: 10px; font-weight: 600; padding: 3px 10px; border-radius: 6px; font-family: 'Calibri', sans-serif; margin-top: 12px; margin-right: 4px; }
+    .badge-app { background: rgba(217,119,6,0.15); color: #D97706; }
+    .badge-file { background: rgba(22,163,74,0.15); color: #4ADE80; }
+    .badge-doc { background: rgba(59,130,246,0.15); color: #60A5FA; }
+    .dl { background: #1E293B; border-radius: 12px; padding: 16px; }
+    .dl-title { font-size: 14px; font-weight: 700; margin-bottom: 6px; }
+    .dl-desc { font-size: 12px; color: #94A3B8; font-family: 'Calibri', sans-serif; line-height: 1.6; }
+    .dl a { color: #D97706; text-decoration: none; font-size: 12px; font-family: 'Calibri', sans-serif; }
+    .dl a:hover { text-decoration: underline; }
+    .footer { text-align: center; font-size: 12px; color: rgba(255,255,255,0.2); font-family: 'Calibri', sans-serif; padding: 24px 0; border-top: 1px solid rgba(255,255,255,0.06); margin-top: 24px; }
+    .stats { display: flex; gap: 24px; margin-bottom: 48px; flex-wrap: wrap; }
+    .stat { text-align: center; }
+    .stat-v { font-size: 28px; font-weight: 700; color: #D97706; }
+    .stat-l { font-size: 11px; color: #64748B; font-family: 'Calibri', sans-serif; margin-top: 2px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <div class="logo-mark">BA</div>
+      <div>
+        <h1>BAForge</h1>
+        <div style="font-size: 11px; color: #B45309;">v3.1</div>
+      </div>
+    </div>
+    <div class="tagline">Forged in 25 years of delivery — AI-Powered BA Toolkit for Regulated Transformation Projects</div>
+
+    <div class="stats">
+      <div class="stat"><div class="stat-v">7</div><div class="stat-l">Interactive apps</div></div>
+      <div class="stat"><div class="stat-v">14</div><div class="stat-l">Agent phases</div></div>
+      <div class="stat"><div class="stat-v">31</div><div class="stat-l">Methodology tasks</div></div>
+      <div class="stat"><div class="stat-v">52</div><div class="stat-l">Excel sheets</div></div>
+      <div class="stat"><div class="stat-v">27</div><div class="stat-l">Workshop templates</div></div>
+      <div class="stat"><div class="stat-v">8</div><div class="stat-l">Domains covered</div></div>
+    </div>
+
+    <h2>Applications</h2>
+    <div class="grid">
+      <a class="card" href="apps/baforge-agent.html">
+        <h3>Transformation Agent</h3>
+        <p>14-phase guided wizard: Business Logic, Data Model, API Specs, Traceability, Governance (RACI, Risks, Change Requests), NFRs, SDLC/Jira, AI document generation. Sidebar navigation with 6 stage groups.</p>
+        <span class="badge badge-app">Main app</span>
+      </a>
+      <a class="card" href="apps/baforge-methodology.html">
+        <h3>Methodology Map</h3>
+        <p>31 end-to-end BA tasks across 6 stages. Click any task to see inputs, outputs, workshop format, tools, and 120+ cross-referenced connections with explanations.</p>
+        <span class="badge badge-app">Reference</span>
+      </a>
+      <a class="card" href="apps/baforge-gallery.html">
+        <h3>Template Gallery</h3>
+        <p>Interactive cross-reference explorer for 3 project domains: EU Institutions, Banking PSD3, Insurance IFRS 17. Click any item to highlight connections.</p>
+        <span class="badge badge-app">Explorer</span>
+      </a>
+      <a class="card" href="apps/yaml-config.html">
+        <h3>YAML Config Generator</h3>
+        <p>Export project data as structured YAML configuration. 9 data sections with CSV import. Client-side download.</p>
+        <span class="badge badge-app">Export tool</span>
+      </a>
+      <a class="card" href="apps/schema-validator.html">
+        <h3>Schema Validator</h3>
+        <p>Validate YAML against BAForge schema: type checking, pattern matching, cross-reference integrity, duplicate detection. A-F scoring.</p>
+        <span class="badge badge-app">Quality</span>
+      </a>
+      <a class="card" href="apps/yaml-to-word.html">
+        <h3>YAML to Word Converter</h3>
+        <p>3-step wizard: load YAML, preview sections, select template (BRD / Func Spec / Handover / Field Mapping), generate .docx.</p>
+        <span class="badge badge-app">Export tool</span>
+      </a>
+      <a class="card" href="apps/landing.html">
+        <h3>Landing Page</h3>
+        <p>Product marketing page with scroll animations, feature showcase, pricing tiers, comparison table, and call-to-action.</p>
+        <span class="badge badge-app">Marketing</span>
+      </a>
+    </div>
+
+    <h2>Excel templates</h2>
+    <div class="grid">
+      <div class="dl">
+        <div class="dl-title">Project Templates (3 domains)</div>
+        <div class="dl-desc">
+          Professional workbooks with conditional formatting, data validation, pie charts, and cross-reference sheets.<br><br>
+          <a href="templates/BAForge_Template_IMMOGEST.xlsx">IMMOGEST — EU Institutions (19 sheets)</a><br>
+          <a href="templates/BAForge_Template_Banking_PSD3.xlsx">Banking PSD3 (17 sheets)</a><br>
+          <a href="templates/BAForge_Template_Insurance_IFRS17.xlsx">Insurance IFRS 17 (16 sheets)</a>
+        </div>
+        <span class="badge badge-file">3 workbooks, 52 sheets total</span>
+      </div>
+      <div class="dl">
+        <div class="dl-title">Workshop Templates</div>
+        <div class="dl-desc">
+          15 structured capture templates (one per task) + 11 BAForge-ready export sheets with formula bridges. Print → fill in workshop → import to BAForge.<br><br>
+          <a href="templates/BAForge_Workshop_Templates.xlsx">Download Workshop Templates (27 sheets)</a>
+        </div>
+        <span class="badge badge-file">27 sheets, 900+ formulas</span>
+      </div>
+    </div>
+
+    <h2>Documentation & assets</h2>
+    <div class="grid3">
+      <div class="dl">
+        <div class="dl-title">Documentation</div>
+        <div class="dl-desc"><a href="docs/BAForge_Documentation.md">Full technical guide</a><br>Architecture, phases, CSV specs, YAML schema, compliance engine</div>
+        <span class="badge badge-doc">512 lines</span>
+      </div>
+      <div class="dl">
+        <div class="dl-title">Pitch Deck</div>
+        <div class="dl-desc"><a href="docs/BAForge_PitchDeck.pptx">Download .pptx</a><br>12 slides: problem, solution, market, competition, moat, roadmap</div>
+        <span class="badge badge-doc">399 KB</span>
+      </div>
+      <div class="dl">
+        <div class="dl-title">Logo & Assets</div>
+        <div class="dl-desc"><a href="assets/baforge-logo.svg">SVG logo</a><br><a href="assets/sample-config.yaml">Sample YAML config</a></div>
+        <span class="badge badge-doc">Brand assets</span>
+      </div>
+    </div>
+
+    <h2>CSV test datasets</h2>
+    <div class="grid3">
+      <div class="dl">
+        <div class="dl-title">EU Institutions</div>
+        <div class="dl-desc"><a href="csv-datasets/immogest_csv_dataset.tar.gz">Download 8 CSVs</a></div>
+      </div>
+      <div class="dl">
+        <div class="dl-title">Banking PSD3</div>
+        <div class="dl-desc"><a href="csv-datasets/templates_banking_psd3.tar.gz">Download 8 CSVs</a></div>
+      </div>
+      <div class="dl">
+        <div class="dl-title">Insurance IFRS 17</div>
+        <div class="dl-desc"><a href="csv-datasets/templates_insurance_ifrs17.tar.gz">Download 5 CSVs</a></div>
+      </div>
+    </div>
+
+    <details style="margin-bottom: 48px;">
+      <summary style="cursor: pointer; font-size: 16px; color: #D97706; font-family: 'Calibri', sans-serif; margin-bottom: 12px;">JSX source files (for Claude.ai artifacts)</summary>
+      <div class="dl" style="margin-top: 12px;">
+        <div class="dl-desc" style="line-height: 2;">
+          These are the original React JSX files that render inside Claude.ai's artifact system.<br>
+          <a href="jsx-source/transformation-agent-v2.jsx">Transformation Agent (1,581 lines)</a><br>
+          <a href="jsx-source/yaml-config-generator.jsx">YAML Config Generator</a><br>
+          <a href="jsx-source/yaml-schema-validator.jsx">Schema Validator</a><br>
+          <a href="jsx-source/yaml-to-word-converter.jsx">YAML to Word Converter</a><br>
+          <a href="jsx-source/baforge-landing.jsx">Landing Page</a><br>
+          <a href="jsx-source/baforge-methodology-map.jsx">Methodology Map</a><br>
+          <a href="jsx-source/baforge-template-gallery.jsx">Template Gallery</a>
+        </div>
+      </div>
+    </details>
+
+    <div class="footer">
+      SFL Consulting — Stéphane François Lefort | BAForge v3.1<br>
+      Senior Business Analyst & BI Expert | 25+ years | Forged in delivery since 1998
+    </div>
+  </div>
+</body>
+</html>
